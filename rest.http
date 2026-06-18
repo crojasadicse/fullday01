@@ -1,0 +1,6 @@
+@baseUrl = http://localhost:9001
+
+### Obtener clientes
+GET {{baseUrl}}/api/clientes
+Accept: text/plain
+
